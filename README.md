@@ -1,4 +1,4 @@
-# tin-homework-03
+# Internet Technologies Homework 4
 This repository was made as a part of the TIN (Technologie internetu / Internet Technologie) course at [PJATK](https://pja.edu.pl).
 It covers 4th Task, which is second Task from the JavaScript and covers connecting JavaScript as a web browser programming language with CSS & HTML.
 
