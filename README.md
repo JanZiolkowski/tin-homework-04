@@ -15,3 +15,16 @@ Implement the requirements below. Your implementation should include the indicat
 ## Useful Links
 - []()
 - []()
+
+
+## Notes:
+- WE SHOULDN"T USE HTML VALIDATION IN THIS TASK!
+
+- USE PERSERVE LOG OPTION IN BROWSER CONSOLE (inspect -> browser console -> settings -> preserve log)
+- It is useful to use debugger in the browser = Debugger is your friend
+
+- 2nd part -> how to show the errors. We should show the errors on the page. The most common way to do it, is to show the error next to the field. We should have specific placeholders for errors and them.
+- For error messages, we should have summary next to submit button. ("There is an error in the form!" is enough) = user should now that something goes wrong in the input
+- we can try to higlight that there is an error in input field by css
+
+- we should set specific url to send POST and differtent action. HERE WE DONT NEED IT. NEXT TASK WILL BE ABOUT SERVER SIDE.
