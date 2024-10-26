@@ -14,7 +14,9 @@ Implement the requirements below. Your implementation should include the indicat
 
 ## Useful Links
 - [Defer and Async flags](https://javascript.info/script-async-defer)
-- [General info about JS form Validation]()
+- [General info about JS form Validation](https://www.w3schools.com/js/js_validation.asp)
+- [JavaScript DOM] (https://www.w3schools.com/js/js_htmldom_document.asp)
+- [SVG tutorial](https://www.w3schools.com/graphics/svg_intro.asp)
 
 
 ## Notes:
