@@ -15,9 +15,12 @@ Implement the requirements below. Your implementation should include the indicat
 ## Useful Links
 - [Defer and Async flags](https://javascript.info/script-async-defer)
 - [General info about JS form Validation](https://www.w3schools.com/js/js_validation.asp)
-- [JavaScript DOM] (https://www.w3schools.com/js/js_htmldom_document.asp)
+- [JavaScript DOM](https://www.w3schools.com/js/js_htmldom_document.asp)
 - [SVG tutorial](https://www.w3schools.com/graphics/svg_intro.asp)
-
+- [Input tag types](https://www.w3schools.com/tags/tag_input.asp)
+- [Used layout - Grid](https://www.w3schools.com/css/css_grid.asp)
+- [Html - Select for dropdown list](https://www.w3schools.com/tags/tag_select.asp)
+- [Main page template problem (footer placement)](https://stackoverflow.com/questions/643879/css-to-make-html-page-footer-stay-at-bottom-of-the-page-with-a-minimum-height-b)
 
 ## Notes:
 - WE SHOULDN"T USE HTML VALIDATION IN THIS TASK!

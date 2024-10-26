@@ -1,3 +1,69 @@
+body{
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 5fr auto;
+    background-color: rgba(245, 245, 237, 0.8);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    color: rgb(67, 0, 0);
+    text-align: center;
+}
+header{
+    padding-top: 5px;
+    padding-bottom: 1vw;
+    text-align: center;
+    height: 10em;
+
+}
+header>img{
+    width: auto;
+    height: 100%;
+    background-color: lightcyan;
+    border-radius: 100px;
+}
+main{
+    display: grid;
+    justify-content: center; /*This property makes it, so that elements of grid layout are in the center*/
+    grid-template-columns: auto auto auto;
+}
+
+form{
+    grid-column: 2/3; /*Ensures that form element is in the middle*/
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center; /*maybe baseline*/
+}
+label{
+    margin: 10px;
+    font-size: 1.5rem;
+}
+input, select {
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 1.02rem;
+}
+
+button {
+    margin: 10px;
+    padding: 5px 30px;
+    border-radius: 15px;
+    font-size: 1.5rem;
+    cursor:pointer;
+    background-color: lightcyan;
+}
+
+button:hover {
+    background-color: lightblue;
+}
+
+footer{
+    text-align: center;
+    border-radius: 55em;
+    background-color: #00d4ff;
+    font-size: 1.1em;
+    color: whitesmoke;
+}
 
 .error{
     border-color: red;
