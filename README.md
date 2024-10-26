@@ -13,7 +13,7 @@ Implement the requirements below. Your implementation should include the indicat
 2.	A function that modifies the content of the page based on the data entered in the form. The form should contain at least 3 fields of different types, all of which should be used to modify the content of the page. (5 points)
 
 ## Useful Links
-- []()
+- [defer and async flags](https://javascript.info/script-async-defer)
 - []()
 
 
