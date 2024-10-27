@@ -20,14 +20,14 @@ function validate(){
     const firstName = document.getElementById('name').value;
     if(!validate_names(firstName)){
         document.getElementById("name").classList.add("current-error")
-        document.getElementById("name_error").innerText="Please provide first name in proper format!"
+        document.getElementById("name_error").innerText="Please provide first name starting with capital letter!"
         general_flag=false
     }
 
     const secondName = document.getElementById('surname').value;
     if(!validate_names(secondName)){
         document.getElementById("surname").classList.add("current-error")
-        document.getElementById("surname_error").innerText="Please provide surname in proper format!"
+        document.getElementById("surname_error").innerText="Please provide surname starting with capital letter!"
         general_flag=false
     }
 
@@ -41,12 +41,12 @@ function validate(){
     const password = document.getElementById("initial_password").value
 
     const validate_password = (potential_password) => {
-        return potential_password.match(/^(?=.*[A-Z])(?=.*[a-z])(?=.*\d).{5,}$/)
+        return potential_password.match(/^(?=(.*[A-Z]){2,})(?=(.*[a-z]){2,})(?=(.*\d){2,}).{5,}$/)
     }
 
     if(!validate_password(password)){
         document.getElementById("initial_password").classList.add("current-error")
-        document.getElementById("initial_password_error").innerText="Please input password, which has at least 5 characters, one capital letter,one small letter and a digit."
+        document.getElementById("initial_password_error").innerText="Please input password, which has at least two capital, small letters, digits and total of 8 characters."
         general_flag=false
     }
 
