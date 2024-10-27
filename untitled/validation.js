@@ -10,7 +10,6 @@ function validate(){
     let general_flag  =true;
     const mail = document.getElementById('email').value;
     const validate_email = (email) => {return email.match(/^(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/);};
-    console.log(validate_email(mail))
     if (!validate_email(mail)){
     document.getElementById("email").classList.add("current-error")
     document.getElementById("email_error").innerText="Please provide email in proper format!"
@@ -31,8 +30,32 @@ function validate(){
         document.getElementById("surname_error").innerText="Please provide surname in proper format!"
         general_flag=false
     }
-    //We can access elements throught selectors
-    //document.querySelector('')
+
+    const ifSelected = document.getElementById("type_of_user").selectedIndex
+    if(ifSelected!==0 && ifSelected!==1 ){
+        document.getElementById("type_of_user").classList.add("current-error")
+        document.getElementById("type_of_user_error").innerText="Please select Nurse or Doctor option!"
+        general_flag=false
+    }
+
+    const password = document.getElementById("initial_password").value
+
+    const validate_password = (potential_password) => {
+        return potential_password.match(/^(?=.*[A-Z])(?=.*[a-z])(?=.*\d).{5,}$/)
+    }
+
+    if(!validate_password(password)){
+        document.getElementById("initial_password").classList.add("current-error")
+        document.getElementById("initial_password_error").innerText="Please input password, which has at least 5 characters, one capital letter,one small letter and a digit."
+        general_flag=false
+    }
+
+    const repeated_password = document.getElementById("repeat_password").value
+    if (password!==repeated_password){
+        document.getElementById("repeat_password").classList.add("current-error")
+        document.getElementById("repeat_password_error").innerText="Please repeat password properly, so it is the same one!"
+        general_flag=false
+    }
     if(!general_flag){
         document.getElementById('summary_error').innerText="Please provide proper input in the form!"
     }
