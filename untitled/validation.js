@@ -46,7 +46,7 @@ function validate(){
 
     if(!validate_password(password)){
         document.getElementById("initial_password").classList.add("current-error")
-        document.getElementById("initial_password_error").innerText="Please input password, which has at least two capital, small letters, digits and total of 8 characters."
+        document.getElementById("initial_password_error").innerText="Please input password, which has at least two capital letters, small letters, digits and total of 8 characters."
         general_flag=false
     }
 
