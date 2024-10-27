@@ -6,7 +6,7 @@
  * @returns {boolean}
  */
 function validate(){
-    // reset_errors()
+    reset_errors()
     let general_flag  =true;
     const mail = document.getElementById('email').value;
     const validate_email = (email) => {return email.match(/^(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/);};
@@ -17,6 +17,7 @@ function validate(){
         general_flag=false
     }
     const validate_names = (name_variable) => { return name_variable.match(/^[A-Z][a-z]+$/);}; //Lambda expression for matching the fist name and surnames
+    // this regex may be possible for polish /^[A-ZĄĆĘŁŃÓŚŻŹ][a-ząćęłńóśżź]+$/
     const firstName = document.getElementById('name').value;
     if(!validate_names(firstName)){
         document.getElementById("name").classList.add("current-error")
