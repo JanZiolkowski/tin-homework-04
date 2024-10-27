@@ -4,7 +4,7 @@ body{
     grid-template-rows: auto 5fr auto;
     background-color: rgba(245, 245, 237, 0.8);
     font-family: 'Courier New', Courier, monospace;
-    font-size: 16px;
+    font-size: 14px;
     color: rgb(67, 0, 0);
     text-align: center;
 }
@@ -35,8 +35,8 @@ form{
     align-items: center; /*maybe baseline*/
 }
 label{
-    margin: 10px;
-    font-size: 1.5rem;
+    margin-bottom: 5px;
+    font-size: 1.4rem;
 }
 input, select {
     padding: 10px 20px;
@@ -65,6 +65,12 @@ footer{
     color: whitesmoke;
 }
 
-.error{
+.current-error{
     border-color: red;
+}
+
+span.error-display{
+    color: darkred;
+    font-weight: bold;
+    padding: 5px;
 }
