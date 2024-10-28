@@ -16,7 +16,7 @@
     </header>
     <main>
         <section id="section-form">
-        <form novalidate  onsubmit="modify_content(); return false">
+        <form novalidate  onsubmit="modify_content(); return false"> <!--I need here to return false, because I don't want to refresh the page -->
             <label for="email">Email:</label>
             <input type="email"  name="email" id="email" placeholder="Provide your email">
             <span id="email_error" class="error-display" ></span>
