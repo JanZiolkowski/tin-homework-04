@@ -22,6 +22,7 @@ Implement the requirements below. Your implementation should include the indicat
 - [Html - Select for dropdown list](https://www.w3schools.com/tags/tag_select.asp)
 - [Main page template problem (footer placement)](https://stackoverflow.com/questions/643879/css-to-make-html-page-footer-stay-at-bottom-of-the-page-with-a-minimum-height-b)
 - [Regexes](https://regexone.com/lesson/line_beginning_end)
+- [Named item](https://www.w3schools.com/Jsref/met_htmlcollection_nameditem.asp)
 ## Notes:
 - WE SHOULDN"T USE HTML VALIDATION IN THIS TASK!
 

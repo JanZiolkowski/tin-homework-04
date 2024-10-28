@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script async src="shopping.js" type="application/javascript"></script>
+    <title>Shopping List</title>
+</head>
+<body>
+    <header>
+        E-Shopping List:
+    </header>
+    <main>
+        <form>
+
+            <label>
+                Item:
+                <input type="text" name="item">
+            </label>
+
+            <label>
+                Amount:
+                <input type="number" name="quantity" min="1" max="20" step="1">
+            </label>
+
+            <label>
+                Price:
+                <input type="text" name="price">
+            </label>
+            <button type="submit"  onclick="return validate()" onsubmit="submit()">
+                Add item
+            </button>
+            <button type="submit"  onclick="reset()">
+                Reset list
+            </button>
+        </form>
+        <table>
+            <th>Item</th>
+            <th>Amount</th>
+            <th>Price</th>
+            <th>Calculated Price</th>
+        </table>
+        <p>Total price:</p>
+    </main>
+<!--    <footer>-->
+<!--        <p>Copyright © Jan Ziółkowski All Rights Reserved</p>-->
+<!--    </footer>-->
+</body>
+</html>
