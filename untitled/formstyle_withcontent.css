@@ -29,7 +29,7 @@ main{
 }
 
 section#section-form{
-    grid-column: 2/4; /*Ensures that form element is in the middle*/
+    grid-column: 2/3; /*Ensures that form element is in the middle*/
     grid-row: 1/6;
 }
 section#section-output{

@@ -13,12 +13,5 @@ function modify_content(){
     document.getElementById("output_password").innerHTML= "Encrypted with proper password!"
     document.getElementById("output_summary").innerHTML = "Last Proper Output:"
 
-    document.getElementById("section-form").style.gridColumnStart=2;
-    document.getElementById("section-form").style.gridColumnEnd=3;
 
-    // output.hidden=false;
-    //
-    // for (let x of output.children){
-    //     x.hidden=false;
-    // }
 }
