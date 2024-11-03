@@ -2,7 +2,7 @@ body{
     min-height: 100vh;
     display: grid;
     grid-template-rows: auto 5fr auto;
-    background-color: rgba(245, 245, 237, 0.8);
+    background: linear-gradient(120deg,rgba(245, 245, 237, 0.8),cyan);
     font-family: 'Courier New', Courier, monospace;
     font-size: 14px;
     color: rgb(67, 0, 0);

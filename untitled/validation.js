@@ -14,6 +14,8 @@ function validate(){
     document.getElementById("email").classList.add("current-error")
     document.getElementById("email_error").innerText="Please provide email in proper format!"
         general_flag=false
+    }else{
+        document.getElementById("email").classList.remove("current-error")
     }
     const validate_names = (name_variable) => { return name_variable.match(/^[A-Z][a-z]+$/);}; //Lambda expression for matching the fist name and surnames
     // this regex may be possible for polish /^[A-ZĄĆĘŁŃÓŚŻŹ][a-ząćęłńóśżź]+$/
@@ -22,6 +24,8 @@ function validate(){
         document.getElementById("name").classList.add("current-error")
         document.getElementById("name_error").innerText="Please provide first name starting with capital letter!"
         general_flag=false
+    }else{
+        document.getElementById("name").classList.remove("current-error")
     }
 
     const secondName = document.getElementById('surname').value;
@@ -29,6 +33,8 @@ function validate(){
         document.getElementById("surname").classList.add("current-error")
         document.getElementById("surname_error").innerText="Please provide surname starting with capital letter!"
         general_flag=false
+    }else{
+        document.getElementById("surname").classList.remove("current-error")
     }
 
     const ifSelected = document.getElementById("type_of_user").selectedIndex
@@ -36,6 +42,8 @@ function validate(){
         document.getElementById("type_of_user").classList.add("current-error")
         document.getElementById("type_of_user_error").innerText="Please select Nurse or Doctor option!"
         general_flag=false
+    }else{
+        document.getElementById("type_of_user").classList.remove("current-error")
     }
 
     const password = document.getElementById("initial_password").value
@@ -48,6 +56,8 @@ function validate(){
         document.getElementById("initial_password").classList.add("current-error")
         document.getElementById("initial_password_error").innerText="Please input password, which has at least two capital letters, small letters, digits and total of 8 characters."
         general_flag=false
+    }else{
+        document.getElementById("initial_password").classList.remove("current-error")
     }
 
     const repeated_password = document.getElementById("repeat_password").value
@@ -55,6 +65,8 @@ function validate(){
         document.getElementById("repeat_password").classList.add("current-error")
         document.getElementById("repeat_password_error").innerText="Please repeat password properly, so it is the same one!"
         general_flag=false
+    }else{
+        document.getElementById("repeat_password").classList.remove("current-error")
     }
     if(!general_flag){
         document.getElementById('summary_error').innerText="Please provide proper input in the form!"
@@ -69,5 +81,7 @@ function reset_errors(){
     for (x of collection){
         x.innerText = ""
     }
+
+
 }
 
